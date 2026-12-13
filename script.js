@@ -82,3 +82,5 @@ $('resetBtn').addEventListener('click',()=>{searchInput.value='';cuisineSelect.v
 $('closeDialog').addEventListener('click',()=>dialog.close());
 dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close();});
 render();
+
+ document.querySelectorAll("[data-scene]").forEach(button=>button.addEventListener("click",()=>{searchInput.value=button.dataset.scene;cuisineSelect.value="all";categorySelect.value="all";budgetSelect.value="all";render();}));
